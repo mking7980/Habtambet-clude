@@ -8,7 +8,7 @@ from telegram.ext import (
     ContextTypes,
 )
 
-​BOT_TOKEN = os.environ.get("BOT_TOKEN")
+BOT_TOKEN = os.environ.get("BOT_TOKEN")
 WEB_APP_URL = "https://habtambet.ai.studio"
 BANNER_PATH = "habtambet.jpg"
 
