@@ -1,0 +1,1 @@
+worker: python habtambet.py
